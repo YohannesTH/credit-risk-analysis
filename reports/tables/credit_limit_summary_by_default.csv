@@ -1,0 +1,3 @@
+customer_group,total_customers,average_credit_limit,minimum_credit_limit,maximum_credit_limit
+Did Not Default,23364,178099.73,10000,1000000
+Defaulted,6636,130109.66,10000,740000
