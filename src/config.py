@@ -9,6 +9,9 @@ DATA_DIR = ROOT_DIR / "data"
 RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 
+# SQLite database path
+DB_PATH = PROCESSED_DIR / "credit_risk.db"
+
 # Report directories
 REPORTS_DIR = ROOT_DIR / "reports"
 TABLES_DIR = REPORTS_DIR / "tables"
@@ -77,3 +80,4 @@ MARRIAGE_MAP = {
     2: "Single",
     3: "Others",
 }
+
