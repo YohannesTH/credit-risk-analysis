@@ -1,0 +1,5 @@
+prediction_outcome,pay_0,max_payment_delay,num_delayed_months,limit_bal,avg_pay_amt,age
+False Negative,-0.39,0.29,0.2,163518.52,4079.52,36.17
+False Positive,0.81,2.01,2.59,114951.08,2271.11,35.04
+True Negative,-0.4,0.19,0.13,185561.12,6567.27,35.7
+True Positive,1.44,2.26,3.32,119165.19,2423.3,36.19

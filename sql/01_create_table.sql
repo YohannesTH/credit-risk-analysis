@@ -1,0 +1,28 @@
+
+CREATE TABLE IF NOT EXISTS credit_card_clients (
+    id BIGINT PRIMARY KEY,
+    limit_bal NUMERIC,
+    sex INTEGER,
+    education INTEGER,
+    marriage INTEGER,
+    age INTEGER,
+    pay_0 INTEGER,
+    pay_2 INTEGER,
+    pay_3 INTEGER,
+    pay_4 INTEGER,
+    pay_5 INTEGER,
+    pay_6 INTEGER,
+    bill_amt1 NUMERIC,
+    bill_amt2 NUMERIC,
+    bill_amt3 NUMERIC,
+    bill_amt4 NUMERIC,
+    bill_amt5 NUMERIC,
+    bill_amt6 NUMERIC,
+    pay_amt1 NUMERIC,
+    pay_amt2 NUMERIC,
+    pay_amt3 NUMERIC,
+    pay_amt4 NUMERIC,
+    pay_amt5 NUMERIC,
+    pay_amt6 NUMERIC,
+    default_payment_next_month INTEGER
+);

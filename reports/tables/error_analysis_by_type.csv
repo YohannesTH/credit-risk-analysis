@@ -1,0 +1,5 @@
+prediction_outcome,customer_count,mean_default_probability,actual_default_rate
+False Negative,432,0.15112980626623765,1.0
+False Positive,511,0.45610399777772237,0.0
+True Negative,2994,0.12299245930064995,0.0
+True Positive,563,0.5645264250281626,1.0
