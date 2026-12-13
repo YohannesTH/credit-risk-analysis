@@ -1,0 +1,5 @@
+metric,value
+total_customers,30000.0
+defaulted_customers,6636.0
+non_defaulted_customers,23364.0
+default_rate,22.12
